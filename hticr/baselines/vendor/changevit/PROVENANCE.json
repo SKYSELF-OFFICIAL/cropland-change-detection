@@ -1,0 +1,52 @@
+{
+  "repository": "https://github.com/zhuduowang/ChangeViT",
+  "commit": "165422b341a52b3d30c18696667900d4c9c01482",
+  "license": "CC BY-NC-SA 4.0; Meta-origin files retain their Apache-2.0 headers",
+  "local_changes": [
+    "No pretrained file IO or download in constructor; backend verifies author-specified initialization assets",
+    "Token-to-map dimensions follow native input size; 16x16 learned position parameter unchanged",
+    "Cross-attention uses algebraically equivalent PyTorch SDPA; CUDA dense math fallback disabled",
+    "Final decoder returns unchanged classifier logits instead of sigmoid probability; the common trainer applies BCEWithLogits and per-image Dice"
+  ],
+  "upstream_files": {
+    "LICENSE": "047d2259741a3ebb30d8c8a43d4ba79b5b229a069acd1d2bea49f22b297d8e98",
+    "model/decoder.py": "42493645e5755979f12941fd15ebceb80f8e80b29bd44b58473a42a12f4b78ac",
+    "model/encoder.py": "911084b1ba838e9f82bc055162c98e7034091b80595c90ab23c04bdca20177c8",
+    "model/layers/__init__.py": "918196a6ce5c087cad373ec42652e17d5890f80a863943a064c779fe3e1c7445",
+    "model/layers/attention.py": "d87d6c1063e6e4021ef9a263abfdcabb9f5b4ae355d91b30ecd0d28bd55b0330",
+    "model/layers/block.py": "f2e118652d0cce4ead02e8c88f06a07db0754685395696df85aa6ae07c222b66",
+    "model/layers/dino_head.py": "21a3c10983280abab3103274e690531a6b97f5145d9d909f5b68863c9b972e84",
+    "model/layers/drop_path.py": "0e992756228930464d447ea1ab9337e463c8b2e6b265aef0639252d592bf2fef",
+    "model/layers/layer_scale.py": "46edeae6b1fce18c1a25a91efa9642604a200d0ba8d05b0e15c72cb8a53936b8",
+    "model/layers/mlp.py": "4253b84f60dbd82696d1c4868517ae6f992c3ddec37b0168061679bec203cd59",
+    "model/layers/patch_embed.py": "087f6d61b517ca6768817885dbcb4dcef7bf48540630f1e819784f6fc666d234",
+    "model/layers/swiglu_ffn.py": "615c5f2760f2d305c4a41d72a751744ab39af521b9b359542770dd01ac708df9",
+    "model/metric_tool.py": "9e4311ed154a7fe002ac5bb72792cb31ec5b412f36c89fb4aaf89a389c11675d",
+    "model/resnet.py": "220f63f1ea7599168ef95eebc253ed0a0f7deda5f62b1eeb0f4fd2ceaec972dc",
+    "model/trainer.py": "8fcfbcbb41a12de414716d356f9cd19152a5d55c097a868b3aa382837efb9848",
+    "model/utils.py": "59f9e6d1e462b8164a1db33daac5907fe562582a10e0137403a9664865ef5201",
+    "README.md": "82023e27dddb446308de3bbc7d44596544eb160ea8988fc3d8d459a62fb41c8b"
+  },
+  "implementation_files": {
+    "LICENSE": "047d2259741a3ebb30d8c8a43d4ba79b5b229a069acd1d2bea49f22b297d8e98",
+    "model/decoder.py": "2f5002fd45517b06af219845329310ef65e1dc5f6b28bb61d4a0647bc39a5e8d",
+    "model/encoder.py": "44795e450e81fe1d015fcbc3165109a9de0de7b4cd115aacc4aa25d17ae056e7",
+    "model/layers/__init__.py": "918196a6ce5c087cad373ec42652e17d5890f80a863943a064c779fe3e1c7445",
+    "model/layers/attention.py": "d87d6c1063e6e4021ef9a263abfdcabb9f5b4ae355d91b30ecd0d28bd55b0330",
+    "model/layers/block.py": "f2e118652d0cce4ead02e8c88f06a07db0754685395696df85aa6ae07c222b66",
+    "model/layers/dino_head.py": "21a3c10983280abab3103274e690531a6b97f5145d9d909f5b68863c9b972e84",
+    "model/layers/drop_path.py": "0e992756228930464d447ea1ab9337e463c8b2e6b265aef0639252d592bf2fef",
+    "model/layers/layer_scale.py": "46edeae6b1fce18c1a25a91efa9642604a200d0ba8d05b0e15c72cb8a53936b8",
+    "model/layers/mlp.py": "4253b84f60dbd82696d1c4868517ae6f992c3ddec37b0168061679bec203cd59",
+    "model/layers/patch_embed.py": "087f6d61b517ca6768817885dbcb4dcef7bf48540630f1e819784f6fc666d234",
+    "model/layers/swiglu_ffn.py": "615c5f2760f2d305c4a41d72a751744ab39af521b9b359542770dd01ac708df9",
+    "model/metric_tool.py": "9e4311ed154a7fe002ac5bb72792cb31ec5b412f36c89fb4aaf89a389c11675d",
+    "model/resnet.py": "220f63f1ea7599168ef95eebc253ed0a0f7deda5f62b1eeb0f4fd2ceaec972dc",
+    "model/trainer.py": "8fcfbcbb41a12de414716d356f9cd19152a5d55c097a868b3aa382837efb9848",
+    "model/utils.py": "59f9e6d1e462b8164a1db33daac5907fe562582a10e0137403a9664865ef5201"
+  },
+  "verification_urls": [
+    "https://github.com/zhuduowang/ChangeViT",
+    "https://raw.githubusercontent.com/zhuduowang/ChangeViT/165422b341a52b3d30c18696667900d4c9c01482/main.py"
+  ]
+}

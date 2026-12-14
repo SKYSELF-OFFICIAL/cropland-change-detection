@@ -1,0 +1,100 @@
+{
+  "source_archive": "PXCLCD_eval_code.zip",
+  "archive_sha256": "292b2fddd504667f063de34e969b7c8069415676bb1d527dcdcc49005e8be204",
+  "lock_scope": "Whole-module normalized AST for reviewed CDMask architecture, configuration, builders, Python deformable-attention interface, and direct decoder dependencies. Comments/formatting do not change the AST lock. Runtime extension binaries are recorded separately.",
+  "files": {
+    "configs/cdmask.py": {
+      "ast_sha256": "6ed05850558f42bdc46881216ac1b4571bd6330892912e6281c47c0bb0bd4fab",
+      "archive_file_sha256": "8bffef14df5adf00161603de611700cf359a95805dc25ef04b282bfa47559dd2"
+    },
+    "configs/_base_/CLCD_config.py": {
+      "ast_sha256": "26e21c2b37a509729e27ab3c61df85fe3503278b6536890c252a082bc95fea33",
+      "archive_file_sha256": "950a93de3d81c9cc3fa85262be07a5bc529b5c1c7f20147193fbe5ce9a944edb"
+    },
+    "utils/config.py": {
+      "ast_sha256": "2d32d5a3bc9c3d5e791d00fdd089d9df122edd3e993a0d9163af339d1bed9645",
+      "archive_file_sha256": "5354f80f43eddfd26d5143fa76e611d2d90204d43b9bd4995155a73687ae52c0"
+    },
+    "utils/build.py": {
+      "ast_sha256": "2b03ef324e032d7f92de1d141b18d2b8bb533ec2be9234ac3b114ef19553ef70",
+      "archive_file_sha256": "4924daf569c38b704a3f5c59d12e6b75a1c408a68d884029b14699ec1eef8fcf"
+    },
+    "utils/util.py": {
+      "ast_sha256": "d3ade1a2acba664ffb6e7386c11a9789408afb5fa9fab0666b0d472d431d9b3a",
+      "archive_file_sha256": "f7abd40a66984b8455ece1c8872a9661b4a33901b0bd4657e68f68c49aac7374"
+    },
+    "rscd/models/build_model.py": {
+      "ast_sha256": "124d9105dcdc9a38335f7058b5b25dd432049c1d91c9b4ecef50173ec6161882",
+      "archive_file_sha256": "810b23216372b409dd5be4fdeef26da3cf7ffd8212b8d0b6d9b8157ce1229943"
+    },
+    "rscd/models/backbones/backbone.py": {
+      "ast_sha256": "f7feea26cdf860cdd26aed5ea4cb7178861c9548067a3eee04218cf8552833e5",
+      "archive_file_sha256": "ec1f60355c71ed309667dfb1276a0a555288b2d627beaecb13c183abc1fb343e"
+    },
+    "rscd/models/backbones/seaformer.py": {
+      "ast_sha256": "ee4201909406fe480a2ad3824cf11b9d20c486d4e1673118d6acdf9d5eaf86f7",
+      "archive_file_sha256": "544d6bfdcf9135a3a785a789c71d7966413b58569eca81b24fdcfdfae21b23a5"
+    },
+    "rscd/models/backbones/__init__.py": {
+      "ast_sha256": "cea8b296018aae9803d101b0174f88a4ec2066d4a5d690acc89a0d72f5a17eab",
+      "archive_file_sha256": "afa457d66fdd5f72b4eabb4caa99727263a8bf75c43079eb95fd89d4a24c899b"
+    },
+    "rscd/models/decoderheads/__init__.py": {
+      "ast_sha256": "b074aa9673393fb8210da54ab652b8e549f7e2121ac6383be40f6397092732b1",
+      "archive_file_sha256": "5d2cd809949c250f4a8dddb409697015e85e101d5b43ab979f548743d8e87cdc"
+    },
+    "rscd/models/decoderheads/cdmask.py": {
+      "ast_sha256": "d2141370fd65dd2cb0c57c59436fef131b88c61b3a3dcf5bc6719dd78b9d8ef2",
+      "archive_file_sha256": "d1964ef78caa1e4c808cfbdfe38f248e055fac3075445fcba834c4aa8bbd51c9"
+    },
+    "rscd/models/decoderheads/pixel_decoder/__init__.py": {
+      "ast_sha256": "35ad89e78bf13acf4ca8adea239b5c79db8001f5cbabbf2cfc7e27680e9c3e57",
+      "archive_file_sha256": "1f45f6a979b53c81ac85894aae6f474f070379b5619abd6ce74204188f97bbf3"
+    },
+    "rscd/models/decoderheads/pixel_decoder/msdeformattn.py": {
+      "ast_sha256": "3ffc6839c907e219f398df2ba6d6ffb5c9c398c480ffec22e6d593ec14f93eda",
+      "archive_file_sha256": "0e9b33e1c961ed21cb114ba8e13525f9523e1b7b244bba86a707936e80486ab3"
+    },
+    "rscd/models/decoderheads/pixel_decoder/ops/functions/__init__.py": {
+      "ast_sha256": "35ad89e78bf13acf4ca8adea239b5c79db8001f5cbabbf2cfc7e27680e9c3e57",
+      "archive_file_sha256": "152d06a432c32ac6d0070f053b16846a6be3d2449422cb971ac447718ac0a95e"
+    },
+    "rscd/models/decoderheads/pixel_decoder/ops/functions/ms_deform_attn_func.py": {
+      "ast_sha256": "ba154a90ef6182870e042c77c7d3e229ab748db67f75eac6f7a8d75444bbd30b",
+      "archive_file_sha256": "905044f66f8699b777f1fceb109b7d845fa40d06dccf8769297002903b74e820"
+    },
+    "rscd/models/decoderheads/pixel_decoder/ops/modules/__init__.py": {
+      "ast_sha256": "380193c2e3fe55385a3325074b81347a341a87b1318852863d5625b81f09008a",
+      "archive_file_sha256": "b72cb718272847a052ec5e8caae1095718438fe2e09b94e9b3acff7b3da7d3f0"
+    },
+    "rscd/models/decoderheads/pixel_decoder/ops/modules/ms_deform_attn.py": {
+      "ast_sha256": "a4a4851e7f3b14171f9fcbc8fa14698897bf90a9e39425a1ed1edca21f1c728c",
+      "archive_file_sha256": "19fd6d65b7e014fed2dbcd46e5aff3603c031d897d9c39df819ea8792d27e893"
+    },
+    "rscd/models/decoderheads/transformer_decoder/__init__.py": {
+      "ast_sha256": "a7770f143d2776904d7affba23a277b8268a33f2adc37b0f3b23702bf87f8f28",
+      "archive_file_sha256": "4988f35c2b5cb979eb8cb9cec66cb447836e866d8a35a5c8d99d988eb015104f"
+    },
+    "rscd/models/decoderheads/transformer_decoder/DEACA.py": {
+      "ast_sha256": "3aaf8fa29887bf45d3948859b4a9fce0f494025ad36bfd036e9866fe62f066e9",
+      "archive_file_sha256": "3cb4fce718ffa80ca533ff70d20078ebb4f0bde67741a019770d062f59a18aa2"
+    },
+    "rscd/models/decoderheads/transformer_decoder/mask2former_transformer_decoder.py": {
+      "ast_sha256": "d5d5654b59a87b45379fd887e1231a90bd6ca28da23438e8fa5cbfd10eafaf5a",
+      "archive_file_sha256": "6f635796332ac21679ca994a0d76f94bd1323f57e08e621820a972f320a1a301"
+    },
+    "rscd/models/decoderheads/transformer_decoder/maskformer_transformer_decoder.py": {
+      "ast_sha256": "cd4ab4560e6e228e72bb24d503225094a6f227e4ce27c2706f7d7b88abe960c2",
+      "archive_file_sha256": "d989f3f3bb768994fd7896ab567be9fe7b5ab219b395dbe8997b13282b42ee51"
+    },
+    "rscd/models/decoderheads/transformer_decoder/position_encoding.py": {
+      "ast_sha256": "ddc4429985d620dcdafedee49d2b3add4d59811b35e949bf5af391104bd2efb2",
+      "archive_file_sha256": "f730faf874eec6c4ea65eb7c20287a0549143c745f811e976a490af5304bbc47"
+    },
+    "rscd/models/decoderheads/transformer_decoder/transformer.py": {
+      "ast_sha256": "75100f38524a5696c7efaa386b95004e727d658004e0456ac27aaea80fd949dd",
+      "archive_file_sha256": "83d5aee20507bcb809c521cbb8359bf12f8589939cbca6360134f1120147b74c"
+    }
+  },
+  "canonical_ast": "Recursive node/field JSON; excludes type_params for Python 3.9-3.12 compatibility"
+}

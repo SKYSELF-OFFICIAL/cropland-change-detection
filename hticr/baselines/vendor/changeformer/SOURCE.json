@@ -1,0 +1,13 @@
+{
+  "repository": "https://github.com/wgcban/ChangeFormer",
+  "commit": "afd1b7ed640aa265a2c730de958416ae7356a2f9",
+  "archive_sha256": "218d0f25d1e7289bd417ca980f235c2a995c8f8dc11eae22872f33b1fa05e5e7",
+  "files": {
+    "models/ChangeFormer.py": "4b5f3f771f590dbec04cafeef8d3aca4b42d3cf50747973dd704700ce2282ff5",
+    "models/ChangeFormerBaseNetworks.py": "2f8968d5601036a4d0721f91c7891af3a6f04f77e03f25e0045b5e44ca478bfe",
+    "models/help_funcs.py": "7976d9134100b23848b909a9c5ba70ab4ca8f7974b53aec2124abecb225f055d",
+    "models/pixel_shuffel_up.py": "73990f8e88028c2516e6bfcb03238bb70bcb38f17e9b350e343ab96fc9a124f6",
+    "README.md": "ed4deb15294f46f38b87eb1634a7ce322fa223d1d2161b575309e789e20e81dc",
+    "LICENSE": "72aa63e48220440097cc87566817a823e6762fdf241ea2b7cf05d1485d3ba090"
+  }
+}

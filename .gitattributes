@@ -1,0 +1,2 @@
+# SHA-checked sources must retain the exact bytes on Windows and Linux.
+* -text
